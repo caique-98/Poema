@@ -1,0 +1,83 @@
+@charset "UTF-8";
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+main{
+    text-align: justify;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    padding: 8vh;
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    font-size: larger;
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.658);
+}
+
+header > p{
+    line-height: 4;
+
+}
+
+header > p > strong > a{
+    text-decoration: none;
+    color: white;
+}
+
+section > p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+p{
+    line-height: 2;
+    text-wrap: nowrap;
+    padding: 20px;
+    font-family: ;
+}
+
+
+section{
+    padding-top: 15vh;
+    padding-bottom: 15vh;
+
+}
+
+section#img1{
+    background-image: url(andar.2.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: 50%;
+    max-width: 100%;
+    box-shadow: -2px 1px 30px 0px rgba(158, 100, 77, 0.438);
+
+}
+
+section#img2{
+    box-shadow: inset 1px 1px 1em rgba(0, 0, 0, 0.493);
+    background-image: url(estrada.jpg);
+    background-size: cover;
+    background-color: gray;
+
+}
+
+.texto{
+    display: inline-block;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.164);
+    color: white;
+    margin-left: 10px;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.61);
+
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
